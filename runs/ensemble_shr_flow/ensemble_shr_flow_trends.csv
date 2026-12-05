@@ -1,0 +1,4 @@
+Ensemble,Top2_Layers,Top2_Mass,LingBot_L0_11_Mass,AST_L12_23_Mass,Optimal_K,Silhouette,Attn_Share,MLP_Share,ACFG_Path,Flow_Path
+Bagging,"[0, 12]",0.26190998565287404,0.5347716897912851,0.4652283101985786,2,0.4217898123817653,0.5499617021142066,0.45003829787210875,runs\ensemble_shr_flow\acfg_bagging_fold2.png,runs\ensemble_shr_flow\signal_flow_bagging_fold2.png
+Boosting,"[12, 13]",0.26268113534772647,0.3839987449658331,0.6160012550271278,2,0.5357763828542319,0.5479818649029035,0.4520181350871679,runs\ensemble_shr_flow\acfg_boosting_fold2.png,runs\ensemble_shr_flow\signal_flow_boosting_fold2.png
+Stacking,"[0, 12]",0.2548837122049795,0.489780519629342,0.5102194803641228,2,0.4493862788391958,0.5507878516070944,0.44921214838466583,runs\ensemble_shr_flow\acfg_stacking_fold2.png,runs\ensemble_shr_flow\signal_flow_stacking_fold2.png

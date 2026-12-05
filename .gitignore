@@ -1,0 +1,44 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets & raw/preprocessed audio/image corpora (too large for git)
+Data/
+SVD_Split/
+SVD_Raw_Backup/
+SVD_MelSpectrograms_MultiPitch/
+
+# Pretrained weights, checkpoints & large binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.npz
+*.wav
+audiomosaic-pretrained/
+
+# Temporary files & LaTeX intermediates
+*.tmp
+*.preprocessing.tmp
+*.aux
+*.log
+*.out
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
