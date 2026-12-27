@@ -1,5 +1,9 @@
 # Spectral Harmonic Routing (SHR) — Voice Pathology Classification & Mechanistic Auditing
 
+<p align="center">
+  <img src="assets/spectral_routing_banner.svg" alt="Spectral Harmonic Routing (SHR v0.2.0) Pipeline" width="100%"/>
+</p>
+
 [![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue.svg)](pyproject.toml)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.6%2B%20(CUDA%2012.6)-ee4c2c.svg)](pyproject.toml)
 [![SHR Package](https://img.shields.io/pypi/v/SpectralHarmonicRouting?label=shr)](https://pypi.org/project/SpectralHarmonicRouting/)
