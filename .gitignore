@@ -38,6 +38,10 @@ audiomosaic-pretrained/
 *.log
 *.out
 
+# Local manuscript / reference PDFs (keep out of public repo)
+section2/
+supplementary_overleaf/
+
 # OS / Editor
 .DS_Store
 Thumbs.db
